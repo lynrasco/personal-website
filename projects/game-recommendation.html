@@ -1,2 +1,659 @@
+<!-- GAME RECOMMENDATION ENGINE -->
 <!DOCTYPE html>
 <html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Game Recommendation Engine | Lyndsey's Portfolio</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="project-detail">
+
+        <a href="../index.html" class="back-button">
+            ← Back to Portfolio
+        </a>
+
+
+        <header class="project-header">
+
+            <p class="project-category">
+                PYTHON APPLICATION • RECOMMENDATION SYSTEM
+            </p>
+
+            <h1>Game Recommendation Engine</h1>
+
+            <p class="project-tagline">
+                Find your next favourite game.
+            </p>
+
+            <p class="project-subtitle">
+                A content-based game recommendation system that
+                suggests similar titles using game descriptions,
+                genres, and supported platforms.
+            </p>
+
+            <a href="https://github.com/lynrasco/game-recommend-engine"
+               class="btn"
+               target="_blank"
+               rel="noopener noreferrer">
+                View on GitHub
+            </a>
+
+        </header>
+
+
+        <!-- PROJECT META -->
+
+        <div class="project-meta">
+
+            <div>
+                <strong>01</strong>
+                <span>Python</span>
+            </div>
+
+            <div>
+                <strong>02</strong>
+                <span>Streamlit</span>
+            </div>
+
+            <div>
+                <strong>03</strong>
+                <span>Machine Learning</span>
+            </div>
+
+            <div>
+                <strong>04</strong>
+                <span>Content-Based Filtering</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT VISUAL -->
+
+        <div class="project-visual">
+
+            <img
+                src="../img/game-recommendation.png"
+                alt="Game Recommendation Engine application"
+                class="project-image"
+            >
+
+        </div>
+
+
+        <!-- WORKFLOW -->
+
+        <section class="project-section workflow-section">
+
+            <div class="section-intro">
+
+                <p class="section-label">
+                    RECOMMENDATION PROCESS
+                </p>
+
+                <h2>How the Recommendation Engine Works</h2>
+
+                <p>
+                    The system analyzes different game attributes
+                    to identify titles with similar characteristics
+                    and generate personalized recommendations.
+                </p>
+
+            </div>
+
+
+            <div class="workflow">
+
+                <div class="workflow-step">
+
+                    <span class="workflow-number">01</span>
+
+                    <h3>Search</h3>
+
+                    <p>
+                        Users search for an existing game in the
+                        available dataset to use as the basis
+                        for their recommendations.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <span class="workflow-number">02</span>
+
+                    <h3>Analyze</h3>
+
+                    <p>
+                        The engine analyzes game information,
+                        including genres, descriptions, and
+                        supported platforms.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <span class="workflow-number">03</span>
+
+                    <h3>Calculate Similarity</h3>
+
+                    <p>
+                        Feature matrices are used to calculate
+                        similarities between the selected game
+                        and other titles in the dataset.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <span class="workflow-number">04</span>
+
+                    <h3>Recommend</h3>
+
+                    <p>
+                        The system ranks similar games and
+                        presents recommendations based on
+                        the user's selected preferences.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OVERVIEW -->
+
+        <div class="project-info">
+
+            <section class="project-section">
+
+                <p class="section-label">
+                    OVERVIEW
+                </p>
+
+                <h2>What is the Game Recommendation Engine?</h2>
+
+                <p>
+                    The Game Recommendation Engine is a Python-based
+                    application designed to help users discover
+                    video games based on titles they already enjoy.
+                </p>
+
+                <p>
+                    Using content-based filtering, the system
+                    analyzes game genres, descriptions, and
+                    platforms to identify and recommend similar titles.
+                </p>
+
+            </section>
+
+
+            <section class="project-section">
+
+                <p class="section-label">
+                    THE PROBLEM
+                </p>
+
+                <h2>Finding your next game can be overwhelming.</h2>
+
+                <p>
+                    With thousands of video games available across
+                    different platforms and genres, finding a new
+                    game that matches a player's interests can
+                    take time.
+                </p>
+
+                <p>
+                    Browsing through large game libraries does not
+                    always make it easy to identify titles with
+                    similar gameplay themes, genres, or descriptions.
+                </p>
+
+            </section>
+
+
+            <section class="project-section">
+
+                <p class="section-label">
+                    THE SOLUTION
+                </p>
+
+                <h2>Discover games based on what you already enjoy.</h2>
+
+                <p>
+                    The recommendation engine analyzes the
+                    characteristics of a selected game and compares
+                    it with other titles in the dataset.
+                </p>
+
+                <p>
+                    By combining multiple similarity measurements,
+                    the application generates recommendations
+                    that users can further customize through
+                    filters and recommendation settings.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- RECOMMENDATION METHODOLOGY -->
+
+        <section class="project-section">
+
+            <div class="section-intro">
+
+                <p class="section-label">
+                    RECOMMENDATION METHODOLOGY
+                </p>
+
+                <h2>Combining Multiple Similarity Measurements</h2>
+
+                <p>
+                    The recommendation system uses three feature
+                    matrices to evaluate similarities between games.
+                    Each feature contributes a different weight
+                    to the final recommendation score.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <span class="feature-number">01</span>
+
+                    <h3>Genre Similarity</h3>
+
+                    <p>
+                        Compares game genres to identify titles
+                        that share similar categories and themes.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">02</span>
+
+                    <h3>Description Similarity</h3>
+
+                    <p>
+                        Uses TF-IDF vectorization to analyze
+                        game descriptions and identify similarities
+                        between their textual content.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">03</span>
+
+                    <h3>Platform Similarity</h3>
+
+                    <p>
+                        Compares supported platforms to identify
+                        games available on similar systems.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">04</span>
+
+                    <h3>Weighted Scoring</h3>
+
+                    <p>
+                        Combines the three similarity measurements
+                        using weighted scores to generate
+                        the final recommendations.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- KEY FEATURES -->
+
+        <section class="project-section">
+
+            <div class="section-intro">
+
+                <p class="section-label">
+                    FUNCTIONALITY
+                </p>
+
+                <h2>Key Features</h2>
+
+                <p>
+                    The application provides several options
+                    that allow users to customize their
+                    game discovery experience.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <h3>Game Search</h3>
+
+                    <p>
+                        Search for a game by title and select
+                        it as the basis for generating recommendations.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <h3>Customizable Recommendations</h3>
+
+                    <p>
+                        Choose how many recommendations to display
+                        and adjust the recommendation style.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <h3>Genre & Platform Filters</h3>
+
+                    <p>
+                        Narrow down recommendations using
+                        preferred game genres and platforms.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <h3>Minimum Rating & Release Year</h3>
+
+                    <p>
+                        Filter recommendations based on
+                        minimum game ratings and release years.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <h3>Recommendation Styles</h3>
+
+                    <p>
+                        Select between Balanced, Similar Genres,
+                        and Similar Gameplay & Story recommendation
+                        preferences.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <h3>Surprise Me</h3>
+
+                    <p>
+                        Randomly select a game that matches
+                        the user's current filters and generate
+                        recommendations from that selection.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGIES -->
+
+        <section class="project-section technologies-section">
+
+            <p class="section-label">
+                DEVELOPMENT
+            </p>
+
+            <h2>Technologies</h2>
+
+            <div class="technology-list">
+
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>pandas</span>
+                <span>scikit-learn</span>
+                <span>TF-IDF</span>
+                <span>NumPy</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREENSHOTS -->
+
+        <section class="project-section screenshots-section">
+
+            <div class="section-intro">
+
+                <p class="section-label">
+                    APPLICATION INTERFACE
+                </p>
+
+                <h2>Project Screenshots</h2>
+
+                <p>
+                    A look at the application's interface,
+                    recommendation settings, and generated results.
+                </p>
+
+            </div>
+
+
+            <div class="screenshots">
+
+                <figure>
+                    <img
+                        src="../img/game-recommendation-home.png"
+                        alt="Game Recommendation Engine homepage"
+                    >
+
+                    <figcaption>
+                        <strong>01</strong>
+                        Application Interface
+                    </figcaption>
+                </figure>
+
+
+                <figure>
+                    <img
+                        src="../img/game-recommendation-settings.png"
+                        alt="Game Recommendation Engine settings"
+                    >
+
+                    <figcaption>
+                        <strong>02</strong>
+                        Recommendation Settings
+                    </figcaption>
+                </figure>
+
+
+                <figure>
+                    <img
+                        src="../img/game-recommendation-results.png"
+                        alt="Game Recommendation Engine results"
+                    >
+
+                    <figcaption>
+                        <strong>03</strong>
+                        Generated Recommendations
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTRIBUTION -->
+
+        <section class="project-section contribution-section">
+
+            <div class="section-intro">
+
+                <p class="section-label">
+                    MY ROLE
+                </p>
+
+                <h2>My Contribution</h2>
+
+                <p>
+                    Through this project, I worked on developing
+                    the recommendation engine and its interactive
+                    application interface.
+                </p>
+
+            </div>
+
+
+            <div class="contribution-grid">
+
+                <article class="contribution-item">
+
+                    <span>01</span>
+
+                    <h3>Data Processing</h3>
+
+                    <p>
+                        Worked with the game dataset and prepared
+                        game attributes for the recommendation process.
+                    </p>
+
+                </article>
+
+
+                <article class="contribution-item">
+
+                    <span>02</span>
+
+                    <h3>Recommendation Logic</h3>
+
+                    <p>
+                        Implemented similarity calculations using
+                        genre, description, and platform information.
+                    </p>
+
+                </article>
+
+
+                <article class="contribution-item">
+
+                    <span>03</span>
+
+                    <h3>Application Development</h3>
+
+                    <p>
+                        Developed an interactive interface using
+                        Streamlit to allow users to search for
+                        games and customize recommendations.
+                    </p>
+
+                </article>
+
+
+                <article class="contribution-item">
+
+                    <span>04</span>
+
+                    <h3>Feature Customization</h3>
+
+                    <p>
+                        Implemented user-controlled recommendation
+                        settings, filtering options, and random
+                        game selection.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING -->
+
+        <section class="project-section learning-section">
+
+            <p class="section-label">
+                REFLECTION
+            </p>
+
+            <h2>What I Learned</h2>
+
+            <p>
+                Through this project, I gained practical experience
+                working with data processing, feature extraction,
+                and content-based recommendation techniques.
+            </p>
+
+            <p>
+                I also developed a better understanding of how
+                different features can be combined using weighted
+                similarity measurements to generate recommendations.
+            </p>
+
+            <p>
+                Building the Streamlit interface allowed me to
+                explore how recommendation logic can be presented
+                through an interactive application with
+                user-controlled settings.
+            </p>
+
+        </section>
+
+
+    </main>
+
+</body>
+
+</html>
